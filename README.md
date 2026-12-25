@@ -195,6 +195,10 @@ The tests stub the Docker API in-process and also start a fake one on a loopback
 on a unix socket, so they run anywhere without a Docker daemon. CI runs them on every pull
 request, builds the image, and scrapes the runner's own daemon through it.
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 [MIT](LICENSE)
